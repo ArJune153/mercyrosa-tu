@@ -1,6 +1,6 @@
 <template>
   <div class="container-home">
-    <img class="img-logo" :src="require('@/assets/Moji.png')" alt="Background Image"/>
+    <img class="img-logo" :src="require('@/assets/Zova.png')" alt="Background Image"/>
     <div>    
     </div>
     <div class="button-container">
