@@ -147,6 +147,13 @@ body {
   margin-top: 20px; /* เพิ่มระยะห่างจากข้อความ */
   flex-wrap: wrap; /* ให้ปุ่มเปลี่ยนบรรทัดเมื่อจอเล็ก */
   margin-bottom: 3.25rem;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  box-sizing: border-box;
+  padding: 0 20px;
 }
 
 .button-container a {
