@@ -4,7 +4,7 @@
     <div>    
     </div>
     <div class="button-container">
-    <a href="https://lin.ee/P80STk2" class="custom-button2">
+    <a href="https://lin.ee/Vf2JXwg" class="custom-button2">
         <i class="fas fa-comments"></i>  <!-- ไอคอนติดต่อแอดมิน -->
         ติดต่อแอดมิน
     </a>
